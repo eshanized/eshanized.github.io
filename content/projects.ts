@@ -44,20 +44,21 @@ export const flagshipProjects: Project[] = [
   {
     id: 'm31a',
     name: 'M31A',
-    tagline: 'Autonomous coding-agent runtime',
+    tagline: 'Terminal-first AI coding agent & code-intelligence CLI',
     description:
-      'A Rust-native autonomous software-engineering runtime with non-bypassable policy gates and verifiable execution. The model proposes actions; the runtime decides what is allowed to happen.',
+      'An open-source, MIT-licensed TypeScript and Node.js coding agent for the terminal, combining repository exploration, static dependency impact analysis, approval-controlled tool execution, and scriptable automation.',
     status: 'active',
-    technologies: ['Rust', 'TUI', 'LLMs', 'Git Internals', 'Linux cgroups v2', 'SQLite WAL'],
+    technologies: ['TypeScript', 'Node.js 20+', 'React/Ink TUI', 'M31A Impact', 'MCP', 'NVIDIA NIM'],
     links: [
       { label: 'Repository', url: 'https://github.com/eshanized/M31A' },
-      { label: 'Documentation', url: 'https://m31a.tonmoyinfrastructure.org' },
+      { label: 'Official website', url: 'https://m31a.tonmoyinfrastructure.org/' },
+      { label: 'Documentation', url: 'https://eshanized.is-a.dev/M31A/' },
     ],
     narrative: [
-      'Most coding agents are chatbots with terminal access. M31A is an autonomous engineering runtime with an intelligence engine inside.',
-      'A deterministic 11-stage policy gate sits between the model and every file mutation, command execution, and network request. The model never possesses ambient permissions or direct shell access.',
-      'Completion is not declared — it is verified. A mission is admitted as complete only when compiler diagnostics are clean, tests pass in an isolated sandbox, and a cryptographic SHA-256 evidence digest is generated.',
-      'Failures are treated as recoverable execution states. Two-phase atomic SQLite WAL commits preserve verified checkpoints while isolating failures, and crash recovery verifies invariants before safely resuming.',
+      'M31A is a terminal-first coding agent built with TypeScript and an interactive React/Ink interface. It supports repository exploration, patch-based edits, Git inspection, and approved shell execution.',
+      'M31A Impact builds a local dependency graph for supported TypeScript and JavaScript, JSON manifests, and Python inputs, helping developers inspect references and likely change impact before editing.',
+      'Workspace trust, approval modes, policy rules, and optional container or operating-system sandboxing provide explicit controls around tool execution. These controls complement rather than replace review of commands and diffs.',
+      'MCP servers, Agent Skills, lifecycle hooks, model-provider configuration, Git worktrees, and headless JSON or streaming-JSON output connect M31A to wider development and CI workflows.',
     ],
     visual: {
       type: 'agent-pipeline',
