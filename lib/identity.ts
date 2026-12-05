@@ -197,12 +197,12 @@ export const identity = {
     {
       id: 'm31a',
       name: 'M31A',
-      tagline: 'Autonomous coding-agent runtime with verifiable policy gates',
+      tagline: 'Terminal-first TypeScript AI coding agent and code-intelligence CLI',
       description:
-        'A Rust-native autonomous software-engineering runtime with non-bypassable policy gates and verifiable execution.',
-      url: 'https://m31a.tonmoyinfrastructure.org',
+        'An open-source, MIT-licensed TypeScript and Node.js coding agent for the terminal, with repository exploration, static dependency impact analysis, approval-controlled tool execution, MCP, and headless automation.',
+      url: 'https://m31a.tonmoyinfrastructure.org/',
       repositoryUrl: 'https://github.com/eshanized/M31A',
-      technologies: ['Rust', 'TUI', 'LLMs', 'Git Internals', 'Linux cgroups v2', 'SQLite WAL'],
+      technologies: ['TypeScript', 'Node.js 20+', 'React/Ink TUI', 'M31A Impact', 'MCP', 'NVIDIA NIM'],
     },
     {
       id: 'polaris',
